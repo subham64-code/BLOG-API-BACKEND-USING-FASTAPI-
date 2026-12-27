@@ -1,3 +1,12 @@
 from pydantic import BaseModel
 
-class 
+#inputed data
+
+class createblog(BaseModel):
+  title:str
+  completed:str
+#outputed data
+class showblog(BaseModel):
+  id:int
+  title:str
+  completed:str
